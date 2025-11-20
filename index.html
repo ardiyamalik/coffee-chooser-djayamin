@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Coffee Chooser — Toko Kopi Djayamin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 class="title">Coffee Chooser Djayamin ☕</h1>
+      <p class="subtitle">Bingung pesan apa? Pilih filter, lalu tekan <strong>Aku Pesan Apa?</strong></p>
+    </header>
+
+    <section class="controls">
+      <div class="row">
+        <label>
+          Kategori
+          <select id="category">
+            <option value="all">All (Coffee / Non-Coffee / Food / Toast)</option>
+            <option value="coffee">Coffee</option>
+            <option value="non-coffee">Non-Coffee</option>
+            <option value="food">Food</option>
+            <option value="toast">Toast</option>
+          </select>
+        </label>
+
+        <label>
+          Rasa
+          <select id="taste">
+            <option value="all">All</option>
+            <option value="manis">Manis</option>
+            <option value="strong">Strong</option>
+            <option value="creamy">Creamy</option>
+            <option value="asam">Asem</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="row">
+        <label>
+          Kopi Susu?
+          <select id="kopisusu">
+            <option value="all">All</option>
+            <option value="yes">Kopi Susu</option>
+            <option value="no">Bukan Kopi Susu</option>
+          </select>
+        </label>
+
+        <label>
+          Harga
+          <select id="price">
+            <option value="all">All</option>
+            <option value="<=18000">≤ 18k</option>
+            <option value="18001-21000">18k - 21k</option>
+            <option value="22000-24000">22k - 24k</option>
+            <option value=">=25000">≥ 25k</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="row">
+        <label>
+          Mode
+          <select id="mode">
+            <option value="normal">Normal (ikuti filter)</option>
+            <option value="random-total">Random Total (abaikan filter)</option>
+            <option value="surprise">Surprise Extreme</option>
+            <option value="food">Food Random</option>
+            <option value="favorite">Favorite Mode (utamakan favorit)</option>
+          </select>
+        </label>
+
+        <button id="choose-btn" class="primary-btn">Aku Pesan Apa?</button>
+      </div>
+    </section>
+
+    <section class="result">
+      <div class="result-card">
+        <div class="img-wrap" id="img-wrap" aria-hidden="true"></div>
+        <div class="meta">
+          <h2 id="drink-name">Klik tombol untuk memilih</h2>
+          <p id="drink-info" class="muted">Hasil akan tampil di sini</p>
+        </div>
+        <div class="actions">
+          <button id="fav-btn" class="icon-btn" title="Tambah ke favorit">☆</button>
+          <button id="another-btn" class="ghost-btn" title="Pilih lagi">Pilih Lagi</button>
+        </div>
+      </div>
+      <div id="toast" class="toast hidden"></div>
+    </section>
+
+    <footer class="foot">
+      <small>Data menu: coffee shop langganan — harga dalam IDR (contoh 23k = 23000)</small>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
